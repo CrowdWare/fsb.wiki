@@ -1,4 +1,4 @@
-# Welcome to the FlatSiteBuilder-Wiki!
+# Welcome to the FlatSiteBuilder documentation!
 Thank you for your interest into our content management system.
 
 ## Install
