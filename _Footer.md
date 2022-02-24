@@ -1,1 +1,1 @@
-Find the website for FlatSiteBuilder here: [https://fsb.crowdware.at](https://fsb.crowdware.at)
+Die Webseite für den FlatSiteBuilder findest Du hier: [https://fsb.crowdware.at](https://fsb.crowdware.at)
