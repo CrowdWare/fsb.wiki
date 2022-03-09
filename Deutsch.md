@@ -40,3 +40,31 @@ Hier kannst Du die ein paar Eigenschaften der Webseite einstellen.
 
 ## Erste Schritte
 Nach dem Du die Anwendung nun gestartet hast, werden wir ein neues Projekt anlegen.  
+Fülle hierfür einfach die Felder im Dialog aus. Du kannst die Werte später unter Einstellungen noch anpassen und das Thema unter Aussehen neu auswählen.  
+Standardmässig wird für das Projekt ein Verzeichnis unterhalb des Installtionspfades des FlatSiteBuilders mit dem Seiten-Titel angelegt.  
+`/home/[Benutzer]/FlatSiteBuilder/sources/[Seiten-Titel]`  
+Nachdem das Projekt angelegt wurde, rate ich Dir das komplette Verzeichnis, in dem das Projekt angelegt wurde auf einen anderen Platz auf Deiner Festplatte zu verlagern.  
+Dieses Verzeichnis kannst Du dann komplett in die Cloud zum Beispiel auf Github.com hochladen, um es zum einen zu sichern und auch um es im Falle von Github auf Github.pages veröffentichen.  
+Nachdem du das Verzeichnis verschoben hast, kannst Du das Projekt erneut laden, in dem Du im Dashboard auf **Load** klickst.  
+
+### Inhalt bearbeiten
+Wechsel hierzu in der Navigation auf Inhalt.  
+Im Arbeitsbereich siehst Du nun eine Liste mit Seiten. In diesem Fall ist dort ein Eintrag mit der Bezeichnung Index zu sehen.  
+Dies ist die Landingpage für Deine Webseite.  
+Die Quelldatei für diese Seite findest Du unter:  
+`[ProjektPfad]/pages/index.qml`  
+QML bedeutet, das die Datei mit **Q**T **M**arkup **L**anguage gespeichert wurde. Dies ist eine Textdatei mit einem Format, das JSON sehr ähnlich ist.  
+Das Projekt selber wird in der Datei `Site.qml` gespeichert.  
+Die Menus findest Du in der Datei `Menus.qml`.  
+Blogbeiträge werden im Verzeichnis `posts` abgelegt.  
+
+In dem Verzeichnis `layouts` kannst Du später Layout-Dateien ablegen, um entweder die standardmässigen Layouts des Themas zu überschreiben oder aber eigene Layouts nutzen zu können. Dazu später mehr.
+
+Im dem Verzeichnis includes kannst Du später HTML-Datei ablegen, die Du als Vorlage in einer LayoutDatei einfügen kannst. Auch können hier include-Dateien vom Thema abgelegt werden, mit der die include-Dateien vom Thema überschrieben werden. Auch hierzu später mehr.  
+
+
+### Thema überschreiben
+#### Layout überschreiben
+Todo
+#### Include überschreiben
+Todo
