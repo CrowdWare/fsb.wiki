@@ -1,4 +1,4 @@
-# Willkommen im FlatSiteBuilder Dokumentation!
+# Willkommen in der FlatSiteBuilder Dokumentation!
 Vielen Dank für Ihr Interesse an unserem Content Management System.
 
 ## Installieren
