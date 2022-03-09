@@ -72,8 +72,9 @@ Den Pfad für das Verzeichnis kannst Du unter Einstellungen anpassen. Bei Github
 Im nachfolgenden Github Repo siehst Du, wie wir die Verzeichnisskruktur für unsere Verein angelegt haben:  
 [https://github.com/CrowdWare/web](https://github.com/CrowdWare/web)  
 Dort gibt es ein Verzeichnis mit dem Namen **web**, indem sich die Quelldateien für das Webseiten Projekt befindet und auf gleicher Ebene befindet sich hier das Verzeichnis **docs**, in dem die Webseite gehostet wurde.  
-Unter Github, Settings, Pages haben wir nun das Verzeichnis **docs** aus dem Master-Branch ausgewählt, um die Webseite zu hosten.
-![](../../docs/assets/images/pages.png)  
+Unter Github, Settings, Pages haben wir nun das Verzeichnis **docs** aus dem Master-Branch ausgewählt, um die Webseite zu hosten.  
+
+![](http://fsb.crowdware.at/assets/images/pages.png)  
 
 
 ### Thema überschreiben
