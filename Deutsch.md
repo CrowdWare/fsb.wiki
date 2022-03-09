@@ -73,7 +73,7 @@ Im nachfolgenden Github Repo siehst Du, wie wir die Verzeichnisskruktur für uns
 [https://github.com/CrowdWare/web](https://github.com/CrowdWare/web)  
 Dort gibt es ein Verzeichnis mit dem Namen **web**, indem sich die Quelldateien für das Webseiten Projekt befindet und auf gleicher Ebene befindet sich hier das Verzeichnis **docs**, in dem die Webseite gehostet wurde.  
 Unter Github, Settings, Pages haben wir nun das Verzeichnis **docs** aus dem Master-Branch ausgewählt, um die Webseite zu hosten.
-![](/docs/assets/images/pages.png)  
+![](../../docs/assets/images/pages.png)  
 
 
 ### Thema überschreiben
