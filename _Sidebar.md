@@ -1,7 +1,7 @@
 Custom sidebar
 * Deutsch
   * [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
-  * Item 2
+  * [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
 * English
   * Item 1
   * Item 2
