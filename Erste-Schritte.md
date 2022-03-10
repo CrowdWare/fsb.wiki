@@ -49,6 +49,7 @@ Der Bitton Tabelle fügt ein Beispiel für eine Tabelle ein.
 Die Beispiele müssen dann nur noch manuell angepasst werden. Bei dem Hyperlink sollte dann zum Beispiel eine vollständige URL (Internetadresse) eingegeben werden. Und bei dem Bild sollte ein relativer Pfad auf ein Bild eingegeben werden, welches auch dem selben Server liegt oder ein absoluter Pfad (inkl. https://), sollte die Grafik auf einem anderen Server liegen.  
 
 Möchte man eine Überschrift anzeigen, so setzt man vor die Überschrift ein Rautesymbol '#'.  
+Für einen Untertitel nimmt man zwei Rauten '##' und für einen Unter-Untertitel drei Rauten '###'.  
 
 Mehr Details zu Markdown findest Du hier in der [Markdown Dokumentation](https://www.markdownguide.org/basic-syntax/)  
 
