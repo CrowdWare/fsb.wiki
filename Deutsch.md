@@ -1,3 +1,6 @@
+Willkommen in der FlatSiteBuilder Dokumentation!
+Vielen Dank für Dein Interesse an unserem Content Management System.
+
 
 ### Dashboard
 Auf dem Dashboard kannst du ein Projekt laden (Load), ein Projekt neu erstellen (Create New), die Vorschau für die Webseite öffnen (Preview), das Webseite neu generieren (Build Site) und sie veröffentlichen (Publish).  
