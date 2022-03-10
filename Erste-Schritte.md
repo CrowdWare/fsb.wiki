@@ -13,5 +13,10 @@ Dies ist die Landingpage für Deine Webseite.
 Die Quelldatei für diese Seite findest Du unter:  
 `[ProjektPfad]/pages/index.qml`  Siehe [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)  
 
-Mit einem Doppelklick auf den Listeneintrag oder mit einem Klick auf das Bearbeiten-Symbol öffnest Du den Seiten-Editor.  
+Mit einem Doppelklick auf den Listeneintrag oder mit einem Klick auf das Element-Bearbeiten-Symbol öffnest Du den Seiten-Editor.  
 
+Der Seiten-Editor zeigt zum einen ein paar Attribute, wie Titel und Autor und zum anderen ist der Inhalt in Sektionen, Zeilen, Spalten und Module unterteilt.  
+Zusätzlich kann noch das Menu für diese Seite ausgewählt werden und das Muster.   
+Zurzeit gibt es allerings nur ein einziges Menü. Und bei einer Seite wählt man eigentlich das Muster **default** und bei Beiträgen das Muster **post**.  
+
+  
