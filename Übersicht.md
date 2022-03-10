@@ -1,0 +1,3 @@
+Der FlatSiteBuilder besteht im wesentlichen aus zwei Bereichen. Der Navigation, welche standardmässig auf der linken Seite des Bildschirms zu finden ist und dem Arbeitsbereich, der den größten Teil des Bildschirms einnimmt.  
+Im Grunde genommen diente uns Wordpress als Vorlage für den FlatSiteBuilder. Wenn Du Wordpress bereits kennst, dann wirst Du Dich hier schnell Analogien erkennen.  
+Der Unterschied ist, das Wordpress komplett im Browser läuft und der FlatSiteBuilder lokal auf deinem Rechner läuft, was die Performance beim Erstellen von Webseiten dratisch erhöht. Auch ist es ein Vorteil, das die Änderungen erst nach dem Publishen online verfügbar sind.
