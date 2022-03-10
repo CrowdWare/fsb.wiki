@@ -19,4 +19,18 @@ Der Seiten-Editor zeigt zum einen ein paar Attribute, wie Titel und Autor und zu
 Zusätzlich kann noch das Menu für diese Seite ausgewählt werden und das Muster.   
 Zurzeit gibt es allerings nur ein einziges Menü. Und bei einer Seite wählt man eigentlich das Muster **default** und bei Beiträgen das Muster **post**. Hierzu später mehr, bei [Mehrsprachigkeit](https://github.com/CrowdWare/fsb/wiki/Mehrsprachigkeit).  
 
+### Sektionen  
+Mit Sektionen unterteilen wir die Seite thematisch. Jede Sektion sollte eine Überschrift haben und dort drunter dann Text und Bilder.  
+Sektionen können auch in voller Breite dargestellt werden, um zum Beispiel eine Slideshow (Dia-Show) anzuzeigen oder um eine Grafik über die ganze Breite anzuzeigen, während die Texte eher in einem einheitlichem Rahmen mit fester Breite platziert werden.  
+
+### Zeile  
+Eine Sektion kann man in mehrere Zeilen einteilen. Mit einer Zeile wird somit die Sektion thematisch unterteilt.  
+
+### Spalten
+Eine Zeile kann wiederum in mehrere Spalten unterteilt werden.  
+Man kann zum Beispiel links eine Grafik anzeigen und rechts daneben einen Text zu der Grafik platzieren.  
+Man kann im Spalten-Einfügen-Dialog aus 11 Mustern eine Spaltenanordnung auswählen.  
+Diese Spalten passen sich dann je nach Gerät, auf dem die Webseite angezeigt wird, automatisch an die Breite des Gerätes an (responsible).  
+Werden auf einem Desktop Computer bis zu 4 Spalten angezeigt, so sieht man auf dem Mobil-Telefon lediglich eine Spalte und die anderen drei Spalten werden untereinander angezeigt.  
+
 
