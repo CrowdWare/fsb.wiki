@@ -1,6 +1,6 @@
 Custom sidebar
 * Deutsch
-  * [Item 1](url)
+  * [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
   * Item 2
 * English
   * Item 1
