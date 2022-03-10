@@ -33,4 +33,9 @@ Man kann im Spalten-Einfügen-Dialog aus 11 Mustern eine Spaltenanordnung auswä
 Diese Spalten passen sich dann je nach Gerät, auf dem die Webseite angezeigt wird, automatisch an die Breite des Gerätes an (responsible).  
 Werden auf einem Desktop Computer bis zu 4 Spalten angezeigt, so sieht man auf dem Mobil-Telefon lediglich eine Spalte und die anderen drei Spalten werden untereinander angezeigt.  
 
+### Module
+Als Module kann man zwischen Text (einfaches HTML und Javascript), Markdown (eine sehr simple Formatierungssprache), einem Bild-Editor, einem Karussel und diversen anderen Modulen, die als Plugins nachinstalliert werden können, auswählen.  
+Wir werden im weiteren Verlauf den Markdown-Editor verwenden, der es unter anderem auch ermöglicht, einfaches HTML zu benutzen.  
+
+### Markdown  
 
