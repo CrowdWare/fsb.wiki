@@ -38,4 +38,17 @@ Als Module kann man zwischen Text (einfaches HTML und Javascript), Markdown (ein
 Wir werden im weiteren Verlauf den Markdown-Editor verwenden, der es unter anderem auch ermöglicht, einfaches HTML zu benutzen.  
 
 ### Markdown  
+Im Markdown-Editor kann Du ganz einfach Texte eingeben, die auf Deiner Webseite angezeigt werden sollen.  
+Möchtest Du ein Wort in **Fettschrift** anzeigen, dann fügst Du vor und hinter dem Wort zwei Sterne '**' ein.  
+Möchtest Du ein Wort *kuriv* anzeigen, dann fügst Du vor und hinter dem Wort ein Stern '*' ein.
+Du kannst das Wort auch mit einem Doppelklick markieren und den entsprechenden Button oberhalb des Eingebafeldes klicken, damit automatisch die jeweiligen Sterne eingefügt werden.  
+
+Der Button Link fügt ein Beispiel für einen Hyperlink (Referenz auf eine andere HTML-Datei) ein.  
+Der Button Bild fügt eine Beispiel für ein Bild ein.
+Der Bitton Tabelle fügt ein Beispiel für eine Tabelle ein.  
+Die Beispiele müssen dann nur noch manuell angepasst werden. Bei dem Hyperlink sollte dann zum Beispiel eine vollständige URL (Internetadresse) eingegeben werden. Und bei dem Bild sollte ein relativer Pfad auf ein Bild eingegeben werden, welches auch dem selben Server liegt oder ein absoluter Pfad (inkl. https://), sollte die Grafik auf einem anderen Server liegen.  
+
+Möchte man eine Überschrift anzeigen, so setzt man vor die Überschrift ein Rautesymbol '#'.  
+
+Mehr Details zu Markdown findest Du hier in der [Markdown Dokumentation](https://www.markdownguide.org/basic-syntax/)  
 
