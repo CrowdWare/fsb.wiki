@@ -11,4 +11,7 @@ Wechsel hierzu in der Navigation auf Inhalt.
 Im Arbeitsbereich siehst Du nun eine Liste mit Seiten. In diesem Fall ist dort ein Eintrag mit der Bezeichnung Index zu sehen.  
 Dies ist die Landingpage für Deine Webseite.  
 Die Quelldatei für diese Seite findest Du unter:  
-`[ProjektPfad]/pages/index.qml`  
+`[ProjektPfad]/pages/index.qml`  Siehe [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)  
+
+Mit einem Doppelklick auf den Listeneintrag oder mit einem Klick auf das Bearbeiten-Symbol öffnest Du den Seiten-Editor.  
+
