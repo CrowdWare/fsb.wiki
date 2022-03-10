@@ -4,6 +4,7 @@ Custom sidebar
   * [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
   * [Dashboard](https://github.com/CrowdWare/fsb/wiki/Dashboard-(Aktionspanel))
   * [Erste Schritte](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte)
+  * [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)
   * [Thema überschreiben](https://github.com/CrowdWare/fsb/wiki/Thema-%C3%BCberschreiben)
 * English
   * Item 1
