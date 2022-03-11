@@ -12,7 +12,7 @@ Custom sidebar
     * [Markdown](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#markdown)
     * [Grafiken](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#grafiken)
     * [Layout](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#layout)
-    * [Undo Redo](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#undo--redo)
+    * [Undo / Redo](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#undo--redo)
   * [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)
   * [Thema überschreiben](https://github.com/CrowdWare/fsb/wiki/Thema-%C3%BCberschreiben)
 * [English](https://github.com/CrowdWare/fsb/wiki/English)
