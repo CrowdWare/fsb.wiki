@@ -1,7 +1,7 @@
 Custom sidebar
 
 <details>
-  <summary>[Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)</summary>
+  <summary>Deutsch]</summary>
   
   * [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
   * [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
