@@ -11,6 +11,7 @@ Custom sidebar
     * [Module](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#module)
     * [Markdown](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#markdown)
     * [Grafiken](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#grafiken)
+    * [Layout](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#layout)
   * [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)
   * [Thema überschreiben](https://github.com/CrowdWare/fsb/wiki/Thema-%C3%BCberschreiben)
 * [English](https://github.com/CrowdWare/fsb/wiki/English)
