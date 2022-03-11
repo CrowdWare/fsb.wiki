@@ -23,7 +23,7 @@ Zurzeit gibt es allerings nur ein einziges Menü. Und bei einer Seite wählt man
 Mit Sektionen unterteilen wir die Seite thematisch. Jede Sektion sollte eine Überschrift haben und dort drunter dann Text und Bilder.  
 Sektionen können auch in voller Breite dargestellt werden, um zum Beispiel eine Slideshow (Dia-Show) anzuzeigen oder um eine Grafik über die ganze Breite anzuzeigen, während die Texte eher in einem einheitlichem Rahmen mit fester Breite platziert werden.  
 
-### Zeile  
+### Zeilen  
 Eine Sektion kann man in mehrere Zeilen einteilen. Mit einer Zeile wird somit die Sektion thematisch unterteilt.  
 
 ### Spalten
