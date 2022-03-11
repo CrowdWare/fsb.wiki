@@ -6,6 +6,7 @@ Custom sidebar
   * [Erste Schritte](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte)
     * [Inhalt bearbeiten](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#inhalt-bearbeiten)
     * [Sektionen](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#sektionen)
+    * [Zeilen](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#zeilen)
   * [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)
   * [Thema überschreiben](https://github.com/CrowdWare/fsb/wiki/Thema-%C3%BCberschreiben)
 * [English](https://github.com/CrowdWare/fsb/wiki/English)
