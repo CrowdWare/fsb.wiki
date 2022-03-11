@@ -1,5 +1,5 @@
 - [English](https://github.com/CrowdWare/fsb/wiki/English)
-  - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
+  - [Install](https://github.com/CrowdWare/fsb/wiki/Install)
 
 - [Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)
   - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
