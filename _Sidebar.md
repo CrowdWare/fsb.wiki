@@ -11,6 +11,7 @@
     - [Markdown](https://github.com/CrowdWare/fsb/wiki/First-steps#markdown)
     - [Graphics](https://github.com/CrowdWare/fsb/wiki/First-steps#graphics)
     - [Layout](https://github.com/CrowdWare/fsb/wiki/First-steps#layout)
+    - [Undo / Redo](https://github.com/CrowdWare/fsb/wiki/First-steps#undo--redo)
   - [Source Files](https://github.com/CrowdWare/fsb/wiki/Source-Files)
   - [Override Thema](https://github.com/CrowdWare/fsb/wiki/Override-Thema)
 
