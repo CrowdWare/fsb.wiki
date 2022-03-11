@@ -52,5 +52,36 @@ If you want to display a heading, put a hash symbol '#' in front of the heading.
 Two hashes '##' are used for a subtitle and three hashes '###' for a sub-subtitle.  
 
 You can find more details about Markdown here in the [Markdown Documentation](https://www.markdownguide.org/basic-syntax/)  
-The Markdown editor also supports HTML.  
-For example, if you want to highlight a text, you can do that
+The Markdown editor also supports HTML.   
+For example, if you want to highlight a text, you can do it like this.  
+
+`<p class="lead">Lorem ipsum dolor</p>`  
+
+Or you want to display a heading in red, then enter this as follows:  
+`<h1 style="color:red">Welcome</h1>`  
+
+You can find more information about HTML here: [https://www.w3schools.com/](https://www.w3schools.com/).  
+
+### Graphics  
+To embed graphics into the page, use the module named **Image**.  
+There you either click on the displayed graphic or on the small button to the right of the input field for the path.  
+In the dialog that follows, select a graphic file from your computer.  
+You can then enter additional attributes for the graphic or close the editor by clicking on the close button.  
+You can preview the page afterwards by clicking the **View Page** link.  
+The alternative text field is displayed on the web page in place of the graphic if the user has blocked the display of graphics in their browser.  
+The Title field is used to enter the text that should appear as tooltip, when the user moves the mouse over the graphic.  
+A URL (Internet address) can be entered in the Hyperlink field, which the browser loads when the user clicks on the graphic.
+Under Animation you can select how the graphic should be displayed or animated.  
+For example, *BouncingEntrances* -> *Bounce In Left* moves the graphic into the screen from the left side of the screen.  
+It's best to try all the options.  
+
+### Layout
+You can easily move all sections, rows, columns and modules to another place with the mouse (drag'n'drop).  
+For example, if you only want to display a graphic that is currently displayed in full width on the screen, only on the first third of the page and enter text of the graphic to the right, then you can proceed as follows.  
+
+Create a new row by clicking on **(+) Add row** below the graphic. Then click on **(+) Add column**
+and select [1/3 2/3] in the column dialog. Now click on the image module (dark gray area), keep the mouse button pressed, pull the mouse down and release the mouse button as soon as the gray bar is over the left region of the new line and [(+) insert module] has been changed to [Drop Here]. If you did everything correctly, the image module is now in the left column of the new line and you can see in the preview that the graphic now only takes up a third of the space.  
+This way you can move all elements.  
+
+### Undo / Redo
+If you have accidentally moved an element, you can undo it by clicking on the **Undo** button.
