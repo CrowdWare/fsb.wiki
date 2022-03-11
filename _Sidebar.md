@@ -3,6 +3,7 @@
   - [Running the App](https://github.com/CrowdWare/fsb/wiki/Running-the-app)
   - [Dashboard](https://github.com/CrowdWare/fsb/wiki/Dashboard)
   - [First Steps](https://github.com/CrowdWare/fsb/wiki/First-steps)
+  - [Source Files](https://github.com/CrowdWare/fsb/wiki/Source-Files)
 
 - [Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)
   - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
