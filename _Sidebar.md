@@ -4,6 +4,7 @@
   - [Dashboard](https://github.com/CrowdWare/fsb/wiki/Dashboard)
   - [First Steps](https://github.com/CrowdWare/fsb/wiki/First-steps)
     - [Edit Content](https://github.com/CrowdWare/fsb/wiki/First-steps#edit-content)
+    - [Sections](https://github.com/CrowdWare/fsb/wiki/First-steps#sections)
   - [Source Files](https://github.com/CrowdWare/fsb/wiki/Source-Files)
   - [Override Thema](https://github.com/CrowdWare/fsb/wiki/Override-Thema)
 
