@@ -63,7 +63,7 @@ Das Feld Alternativtext wird auf der Webseite an Stelle der Grafik angezeigt, so
 Das Feld Titel dient zur Eingabe des Textes, welcher erscheinen soll, wenn der Nutzer mit der Maus über die Grafik wandert.  
 Mit dem Feld Hyperlink kann eine URL (Internetadresse) eingetragen werden, welche der Browser lädt, wenn der Nutzer auf die Grafik klickt.  
 Unter Animation kann man auswählen, wie die Grafik angezeigt, bzw. animiert werden soll.  
-Bei BouncingEntrances -> Bounce In Left wird die Grafik zum Beispiel von der linken Bildschirmseite her in den Bildschirm bewegt.  
+Bei *BouncingEntrances* -> *Bounce In Left* wird die Grafik zum Beispiel von der linken Bildschirmseite her in den Bildschirm bewegt.  
 Am besten mal alle Optionen ausprobieren.  
 
 
