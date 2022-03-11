@@ -1,2 +1,2 @@
-Willkommen in der FlatSiteBuilder Dokumentation!  
+Willkommen bei der FlatSiteBuilder Dokumentation!  
 Vielen Dank für Dein Interesse an unserem Content Management System.
