@@ -1,4 +1,12 @@
 Custom sidebar
+
+<details>
+  <summary>[Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)</summary>
+  
+  * [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
+  * [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
+</details>
+
 * [Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)
   * [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
   * [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
@@ -18,13 +26,3 @@ Custom sidebar
 * [English](https://github.com/CrowdWare/fsb/wiki/English)
   * Item 1
   * Item 2
-
-<details>
-  <summary>Click to expand!</summary>
-  
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
-</details>
