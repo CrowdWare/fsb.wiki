@@ -4,6 +4,7 @@
   - [Dashboard](https://github.com/CrowdWare/fsb/wiki/Dashboard)
   - [First Steps](https://github.com/CrowdWare/fsb/wiki/First-steps)
   - [Source Files](https://github.com/CrowdWare/fsb/wiki/Source-Files)
+  - [Override Thema](https://github.com/CrowdWare/fsb/wiki/Override-Thema)
 
 - [Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)
   - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
