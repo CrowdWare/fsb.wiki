@@ -52,6 +52,15 @@ Möchte man eine Überschrift anzeigen, so setzt man vor die Überschrift ein Ra
 Für einen Untertitel nimmt man zwei Rauten '##' und für einen Unter-Untertitel drei Rauten '###'.  
 
 Mehr Details zu Markdown findest Du hier in der [Markdown Dokumentation](https://www.markdownguide.org/basic-syntax/)  
+Der Markdown-Editor unterstützt auch HTML.
+Möchtest Du zum Beispiel einen Text hervorheben kannst Du das zum Beispiel so tun.
+
+`<p class="lead">Lorem ipsum dolor</p>`
+
+Oder Du möchtest eine Überschrift in roter Farbe darstellen, dann gibst Du dies wie folgt ein:  
+`<h1 style="color:red">Willkommen</h1>`  
+
+Mehr Infos zu HTML findest du hier: [https://www.w3schools.com/](https://www.w3schools.com/).
 
 ### Grafiken
 Um Grafiken in die Seite einzubinden nutzt Du das Modul mit dem Namen **Bild**.  
@@ -66,5 +75,13 @@ Unter Animation kann man auswählen, wie die Grafik angezeigt, bzw. animiert wer
 Bei *BouncingEntrances* -> *Bounce In Left* wird die Grafik zum Beispiel von der linken Bildschirmseite her in den Bildschirm bewegt.  
 Am besten mal alle Optionen ausprobieren.  
 
+## Layout
+Du kannst alle Sektionen, Zeilen, Spalten und Module einfach mit der Maus (Drag'n'drop) auf einen anderen Platz verschieben.  
+Möchtest Du zum Beispiel eine Grafik, die derzeit in voller Breite auf dem Bildschirm angezeigt wird, nur auf dem ersten Drittel der Seite anzeigen und dafür rechts daneben einen Text zu der Grafik erfassen, dann kannst Du wie folgt vorgehen.  
 
+Lege eine neue Zeile an, in dem Du unterhalb der Grafik auf **(+) Zeile hinzufügen** klickst. Danach klickst Du auf **(+) Spalte hinzufügen** 
+und wählst im Spaltendialog [1/3 2/3] aus. Nun klickst Du auf das Bildmodul (dunkelgrauer Bereich), hälst die Maustaste gedrückt, ziehst die Maus nach unten und lässt die Maustaste los, sobald der graue Balken über der linken Region der neuen Zeile liegt und aus dem Text [(+) Modul einfügen] [Hier fallen lassen] geworden ist. Hast Du alles richtig gemacht, dann befindet sich das Bild-Modul nun in der linken Spalte der neuen Zeile und in der Vorschau kannst Du sehen, das die Grafik nun nur ein drittel des Platzes einnimmt.  
+Auf diese Weise kannst Du alle Elemente verschieben.  
 
+### Undo / Redo
+Hast Du einmal fälschlicherweise ein Element verschoben, kannst Du mit einem Klick auf den Button **Undo** rückgängig machen.
