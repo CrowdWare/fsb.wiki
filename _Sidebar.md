@@ -14,6 +14,3 @@
     - [Undo / Redo](https://github.com/CrowdWare/fsb/wiki/Erste-Schritte#undo--redo)
   - [Quelldateien](https://github.com/CrowdWare/fsb/wiki/Quelldateien)
   - [Thema überschreiben](https://github.com/CrowdWare/fsb/wiki/Thema-%C3%BCberschreiben)
-- [English](https://github.com/CrowdWare/fsb/wiki/English)
-  - Item 1
-  - Item 2
