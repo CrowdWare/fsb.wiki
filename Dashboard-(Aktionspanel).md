@@ -1,13 +1,12 @@
-Auf dem Dashboard kannst du ein Projekt laden (Load), ein Projekt neu erstellen (Create New), die Vorschau für die Webseite öffnen (Preview), das Webseite neu generieren (Build Site) und sie veröffentlichen (Publish).  
+On the dashboard you can load a project (Load), create a new project (Create New), open the preview for the website (Preview), regenerate the website (Build Site) and publish it (Publish).
  
-### Inhalt
-Hier kannst Du Seiten und Beiträge erstellen und bearbeiten.   
-Seiten sind Webseiten, die einen festen Platz im Webauftritt bekommen, während Beiträge die so genannten Blog-Einträge darstellen.  
-Blogs können wie Neuigkeiten auf einer Seite als Liste in Kurzform dargestellt werden und der Nutzer kann dort in der Liste auf den Beitrag klicken, um die Details (den kompletten Beitrag) zu sehen.  
+### Contents
+Here you can create and edit pages and posts.
+Pages are web pages that get a permanent place on the website, while posts represent the so-called blog entries.
+Like news, blogs can be presented as a short-form list on a page and the user can click on the post in the list to see the details (the full post).
 
-### Aussehen
-Hier kannst Du die Menus bearbeiten und das Thema (Muster) wechseln.
+### Appearance
+Here you can edit the menus and change the theme (pattern).
 
-### Einstellungen
-Hier kannst Du die ein paar Eigenschaften der Webseite einstellen.
-
+### Settings
+Here you can set a few properties of the website.
