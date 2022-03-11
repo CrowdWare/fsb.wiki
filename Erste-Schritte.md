@@ -45,11 +45,26 @@ Du kannst das Wort auch mit einem Doppelklick markieren und den entsprechenden B
 
 Der Button Link fügt ein Beispiel für einen Hyperlink (Referenz auf eine andere HTML-Datei) ein.  
 Der Button Bild fügt eine Beispiel für ein Bild ein.
-Der Bitton Tabelle fügt ein Beispiel für eine Tabelle ein.  
+Der Button Tabelle fügt ein Beispiel für eine Tabelle ein.  
 Die Beispiele müssen dann nur noch manuell angepasst werden. Bei dem Hyperlink sollte dann zum Beispiel eine vollständige URL (Internetadresse) eingegeben werden. Und bei dem Bild sollte ein relativer Pfad auf ein Bild eingegeben werden, welches auch dem selben Server liegt oder ein absoluter Pfad (inkl. https://), sollte die Grafik auf einem anderen Server liegen.  
 
 Möchte man eine Überschrift anzeigen, so setzt man vor die Überschrift ein Rautesymbol '#'.  
 Für einen Untertitel nimmt man zwei Rauten '##' und für einen Unter-Untertitel drei Rauten '###'.  
 
 Mehr Details zu Markdown findest Du hier in der [Markdown Dokumentation](https://www.markdownguide.org/basic-syntax/)  
+
+### Grafiken
+Um Grafiken in die Seite einzubinden nutzt Du das Modul mit dem Namen **Bild**.  
+Dort klickst Du entweder auf die angezeigte Grafik oder auf den kleinen Button, rechts neben dem Eingabefeld für den Pfad.  
+In dem nachfolgenden Dialog suchst Du eine Grafik-Datei von Deinem Rechner aus.  
+Danach kannst Du noch zusätzliche Attribute für die Grafik eingeben oder den Editor mit einem Klick auf den Schließen-Button schließen.  
+Du kannst Die Seite danach mit einem Klick auf den Link **Seite ansehen** in der Voschau ansehen.  
+Das Feld Alternativtext wird auf der Webseite an Stelle der Grafik angezeigt, sollte der Nutzer die Anzeige von Grafiken in seinem Browser gesperrt haben.  
+Das Feld Titel dient zur Eingabe des Textes, welcher erscheinen soll, wenn der Nutzer mit der Maus über die Grafik wandert.  
+Mit dem Feld Hyperlink kann eine URL (Internetadresse) eingetragen werden, welche der Browser lädt, wenn der Nutzer auf die Grafik klickt.  
+Unter Animation kann man auswählen, wie die Grafik angezeigt, bzw. animiert werden soll.  
+Bei BouncingEntrances -> Bounce In Left wird die Grafik zum Beispiel von der linken Bildschirmseite her in den Bildschirm bewegt.  
+Am besten mal alle Optionen ausprobieren.  
+
+
 
