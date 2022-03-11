@@ -1,3 +1,6 @@
+- [English](https://github.com/CrowdWare/fsb/wiki/English)
+  - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
+
 - [Deutsch](https://github.com/CrowdWare/fsb/wiki/Deutsch)
   - [Installation](https://github.com/CrowdWare/fsb/wiki/Installation)
   - [Ausführen der App](https://github.com/CrowdWare/fsb/wiki/Ausf%C3%BChren-der-App)
