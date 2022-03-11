@@ -18,3 +18,13 @@ Custom sidebar
 * [English](https://github.com/CrowdWare/fsb/wiki/English)
   * Item 1
   * Item 2
+
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
