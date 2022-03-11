@@ -7,6 +7,7 @@
     - [Sections](https://github.com/CrowdWare/fsb/wiki/First-steps#sections)
     - [Rows](https://github.com/CrowdWare/fsb/wiki/First-steps#rows)
     - [Columns](https://github.com/CrowdWare/fsb/wiki/First-steps#columns)
+    - [Modules](https://github.com/CrowdWare/fsb/wiki/First-steps#modules)
   - [Source Files](https://github.com/CrowdWare/fsb/wiki/Source-Files)
   - [Override Thema](https://github.com/CrowdWare/fsb/wiki/Override-Thema)
 
